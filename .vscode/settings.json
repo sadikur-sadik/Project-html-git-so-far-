@@ -1,9 +1,18 @@
 {
-    "editor.autoClosingBrackets": "languageDefined",
-    "editor.autoClosingComments": "languageDefined",
-    "editor.autoClosingDelete": "auto",
-    "editor.autoClosingOvertype": "auto",
-    "editor.autoClosingQuotes": "languageDefined",
-    "editor.autoIndent": "full",
-    "editor.autoSurround": "languageDefined"
+  "editor.autoClosingBrackets": "languageDefined",
+  "editor.autoClosingComments": "languageDefined",
+  "editor.autoClosingDelete": "auto",
+  "editor.autoClosingOvertype": "auto",
+  "editor.autoClosingQuotes": "languageDefined",
+  "editor.autoIndent": "full",
+  "editor.autoSurround": "languageDefined",
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
